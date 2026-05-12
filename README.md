@@ -2,6 +2,10 @@
 
 a minimal notes app built with react native and expo. clean black and white ui, two views, no navigation library.
 
+## Demo video :
+https://github.com/user-attachments/assets/90d1ceb8-5042-428a-9677-a71051c92964
+
+
 ## screens
 
 **view 1 .. notes list**
